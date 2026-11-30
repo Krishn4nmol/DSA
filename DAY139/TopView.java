@@ -11,7 +11,7 @@ public class TopView { // TC O(nlogn) SC O(n)
         List<Integer> ans = new ArrayList<>();
         if (root == null)
             return ans;
-        TreeMap<Integer, Integer> map = new TreeMap<>();
+        TreeMap<Integer, Integer> map = new TreeMap<>
         Queue<Object[]> q = new LinkedList<>();
         q.add(new Object[]{root, 0});
         while (!q.isEmpty()) {
