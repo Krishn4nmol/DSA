@@ -6,7 +6,7 @@ class TreeNode {
         this.val = val;
     }
 }
-public class BottomView {
+public class BottomView { // TC O(nlogn) SC O(n)
     static List<Integer> bottomView(TreeNode root) {
         List<Integer> ans = new ArrayList<>();
         if (root == null)
