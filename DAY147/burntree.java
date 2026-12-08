@@ -6,7 +6,7 @@ class TreeNode {
         this.val = val;
     }
 }
-public class Main {
+public class burntree { // TC O(n) SC O(n)
     static Map<TreeNode, TreeNode> parent = new HashMap<>();
     static void markParents(TreeNode root) {
         if (root == null) {
