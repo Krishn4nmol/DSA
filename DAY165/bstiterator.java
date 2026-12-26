@@ -6,9 +6,9 @@ class TreeNode {
         this.val = val;
     }
 }
-class BSTIterator {
+class BSTIterator1 {
     Stack<TreeNode> stack = new Stack<>();
-    BSTIterator(TreeNode root) {
+    BSTIterator1(TreeNode root) {
         pushLeft(root);
     }
     void pushLeft(TreeNode root) {
@@ -50,7 +50,7 @@ public class bstiterator { // TC O(h) SC O(h)
             int val = sc.nextInt();
             root = insert(root, val);
         }
-        BSTIterator iterator = new BSTIterator(root);
+        BSTIterator1 iterator = new BSTIterator1(root);
         while (iterator.hasNext()) {
             System.out.print(iterator.next() + " ");
         }
