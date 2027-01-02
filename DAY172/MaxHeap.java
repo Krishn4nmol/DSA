@@ -4,7 +4,7 @@ public class MaxHeap {
     public void initializeHeap() { // TC O(1) SC O(1)
         heap.clear();
     }
-    public void insert(int key) { // TC O(log n) SC O(1)
+    public void insert(int key) { // TC O(logn) SC O(1)
         heap.add(key);
         int ind=heap.size()-1;
         while(ind>0) {
